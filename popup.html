@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <title>CSE নোটিশ</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 104 104" width="38" height="38">
+        <circle cx="52" cy="52" r="50" fill="#0f2a4a"/>
+        <circle cx="52" cy="52" r="43" fill="none" stroke="#d9a441" stroke-width="2.5"/>
+        <path d="M38 36 L24 52 L38 68" fill="none" stroke="#d9a441" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M66 36 L80 52 L66 68" fill="none" stroke="#d9a441" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="52" cy="52" r="6" fill="#fff"/>
+      </svg>
+    </div>
+    <div>
+      <h1 class="wordmark">c<span class="gold">S</span>e<span class="gold">.</span><span class="notice">নোটিশ</span></h1>
+      <p>জাতীয় বিশ্ববিদ্যালয় · প্রফেশনাল অনার্স</p>
+    </div>
+  </header>
+
+  <section class="status" id="statusBox">
+    <div>
+      <strong id="statusTitle">Checking…</strong>
+      <span id="statusDetail"></span>
+    </div>
+    <button id="checkBtn" type="button">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+      Check Now
+    </button>
+  </section>
+
+  <main>
+    <h2>Latest CSE Notices</h2>
+    <ul id="noticeList"></ul>
+    <p id="emptyState" class="empty" hidden>এখনো কোনো CSE নোটিশ পাওয়া যায়নি। নতুন নোটিশ এলে নোটিফিকেশন পাবে।</p>
+  </main>
+
+  <section class="settings">
+    <label class="row">
+      <span>
+        <strong>Collective Notices</strong>
+        <small>CSE-সহ সব প্রফেশনাল কোর্সের নোটিশ</small>
+      </span>
+      <input type="checkbox" id="collectiveToggle">
+    </label>
+    <label class="row">
+      <span>
+        <strong>Check Interval</strong>
+        <small>Chrome খোলা থাকলে</small>
+      </span>
+      <select id="intervalSelect">
+        <option value="15">15 মিনিট</option>
+        <option value="30">30 মিনিট</option>
+        <option value="60">1 ঘণ্টা</option>
+        <option value="180">3 ঘণ্টা</option>
+      </select>
+    </label>
+  </section>
+
+  <footer>
+    <button id="openPageBtn" type="button" class="ghost">Open NU Notice Page</button>
+    <button id="testBtn" type="button" class="ghost">Test Notification</button>
+  </footer>
+
+  <script src="matcher.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

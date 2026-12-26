@@ -1,0 +1,34 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "CSE নোটিশ"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "description": "জাতীয় বিশ্ববিদ্যালয়ের পরীক্ষার নোটিশের পেজ থেকে শুধু CSE (প্রফেশনাল অনার্স) নোটিশ এলে জানিয়ে দেয়।",
+  "host_permissions": [
+    "https://www.nu.ac.bd/*",
+    "https://nu.ac.bd/*"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "CSE নোটিশ",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage"
+  ],
+  "version": "1.2.0"
+}
