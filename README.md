@@ -1,10 +1,25 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="CSE নোটিশ লোগো" width="96">
+  <img src="assets/logo.svg" alt="CSE নোটিশ লোগো" width="160">
 </p>
 
-# cSe. নোটিশ
+<h1 align="center">cSe. নোটিশ</h1>
 
 Chrome extension that alerts you only when a new NU CSE (Professional Honours) notice is published.
+
+<p align="center">
+  বাংলা · English
+</p>
+
+<p align="center">
+  <img alt="Chrome Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest%20V3-20303c">
+  <img alt="NU CSE notices" src="https://img.shields.io/badge/NU%20CSE-notices-e4573d">
+</p>
+
+<p align="center">
+  <a href="https://github.com/sajedrahmanorpo/cSe.Notice/releases">
+    <img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-e4573d?style=for-the-badge">
+  </a>
+</p>
 
 জাতীয় বিশ্ববিদ্যালয়ের [পরীক্ষার নোটিশের পেজ](https://www.nu.ac.bd/examination-notice.php)
 থেকে শুধু **CSE (প্রফেশনাল অনার্স)** নোটিশ এলে Chrome-এ নোটিফিকেশন দেয়।
